@@ -1,0 +1,14 @@
+Crediti asset - Trattoria Fita (anteprima proposta)
+
+hero.mp4, hero-m.mp4, hero.jpg  https://mixkit.co/free-stock-video/sizzling-steak-being-seared-on-a-fiery-grill-45723/  (Mixkit Stock Video Free License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-fiorentina-griglia.jpg  https://www.pexels.com/photo/36966089/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-bistecche-pinze.jpg  https://www.pexels.com/photo/34624131/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-braci.jpg  https://www.pexels.com/photo/18299586/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-manzo-sale.jpg  https://www.pexels.com/photo/10201880/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-pollo-brace.jpg  https://www.pexels.com/photo/27777833/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-tagliatelle-fresche.jpg  https://www.pexels.com/photo/9807689/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-colline-emilia-tramonto.jpg  https://www.pexels.com/photo/40443625/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-colline-bologna.jpg  https://www.pexels.com/photo/36827545/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+
+Logo: nessun logo vero in file. assets/logo.png = icona trifoglio del sito (128px); assets/logo-fita-banner.jpg = ritaglio della foto "Fita 2013 ...t'arcord?" dallo sfondo del sito ufficiale.
+Foto vere: solo assets/own/insegna-fita-tarcord-2013.jpg (vedi own/SOURCE.txt).
